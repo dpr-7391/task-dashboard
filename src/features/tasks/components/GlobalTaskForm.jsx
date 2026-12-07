@@ -175,6 +175,7 @@ function GlobalTaskForm({ onCancel }) {
               <div 
                 key={index} 
                 className="inline-flex items-center px-3 py-1.5 rounded-full text-xs font-medium bg-primary-500 text-white group"
+                data-testid={`selected-tag-${tag}`}
               >
                 <TagIcon className="h-3 w-3 mr-1" />
                 <span>{tag}</span>
