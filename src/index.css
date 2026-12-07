@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;0,900&display=swap');
 
 @theme {
   --color-primary-50: #f0f9ff;
@@ -39,6 +39,32 @@
   --color-neutral-900: #18181b;
   --color-neutral-950: #09090b;
 
+  /* Foco theme (purple) — token scale measured from Figma frame 2009:173 */
+  --color-foco-50: #f7f7fa;
+  --color-foco-100: #f0edff;
+  --color-foco-200: #ede9ff;
+  --color-foco-300: #e7ddff;
+  --color-foco-400: #d5c8ff;
+  --color-foco-500: #7c5cfc;
+  --color-foco-600: #6c51df;
+  --color-foco-700: #6248df;
+  --color-foco-800: #6348c6;
+  --color-foco-900: #5836b8;
+  --color-foco-accent: #8060e8;
+
+  /* Project dot colors */
+  --color-dot-trabalho: #7c5cfc;
+  --color-dot-pessoal: #f6a843;
+  --color-dot-produto: #3abfa4;
+
+  /* Priority badge colors (Figma measurements) */
+  --color-priority-high-bg: #fff0ef;
+  --color-priority-high-text: #d9645e;
+  --color-priority-medium-bg: #fff5e5;
+  --color-priority-medium-text: #a76616;
+  --color-priority-low-bg: #edf8f5;
+  --color-priority-low-text: #258573;
+
   /* Added green color scale */
   --color-green-50: #f0fdf4;
   --color-green-100: #dcfce7;
@@ -59,21 +85,21 @@
   --color-blue-200: #bfdbfe;
   --color-blue-700: #1d4ed8;
 
-  --font-sans:
-    Inter var, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
-    Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif;
+  --font-sans: 'DM Sans', Inter var, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif;
+  --font-heading: 'Manrope', Inter, ui-sans-serif, system-ui, sans-serif;
 
   --shadow-soft:
     0 2px 15px -3px rgba(0, 0, 0, 0.07), 0 10px 20px -2px rgba(0, 0, 0, 0.04);
+  --shadow-foco-logo:
+    0 6px 7px rgba(112, 86, 232, 0.24);
+  --shadow-foco-button:
+    0 8px 20px rgba(108, 81, 223, 0.2);
 }
 
 /*
   The default border color has changed to `currentcolor` in Tailwind CSS v4,
   so we've added these compatibility styles to make sure everything still
   looks the same as it did with Tailwind CSS v3.
-
-  If we ever want to remove these styles, we need to add an explicit border
-  color utility to any element that depends on these defaults.
 */
 @layer base {
   *,
@@ -81,13 +107,13 @@
   ::before,
   ::backdrop,
   ::file-selector-button {
-    border-color: var(--color-neutral-200, currentcolor); /* Changed from gray-200 to neutral-200 */
+    border-color: var(--color-neutral-200, currentcolor);
   }
 
   /* Restore v3 placeholder color behavior */
   input::placeholder,
   textarea::placeholder {
-    color: var(--color-neutral-400, currentColor); /* Using neutral-400 from theme */
+    color: var(--color-neutral-400, currentColor);
   }
 
   /* Restore v3 button cursor behavior */
@@ -99,13 +125,13 @@
 
 body {
   margin: 0;
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+  font-family: 'DM Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  background-color: #f8fafc;
-  color: #334155;
+  background-color: #f7f7fa;
+  color: #20212b;
 }
 
 code {
@@ -130,12 +156,39 @@ code {
   -webkit-backdrop-filter: blur(10px);
 }
 
+/* Frosted glass header from Figma (backdrop-blur 18px, white 88%) */
+.glass-foco {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
 .task-transition {
   transition: all 0.2s ease-in-out;
 }
 
 .task-transition:hover {
   transform: translateY(-2px);
+}
+
+.font-heading {
+  font-family: var(--font-heading);
+}
+
+/* Foco priority badges */
+.badge-alta {
+  background-color: var(--color-priority-high-bg);
+  color: var(--color-priority-high-text);
+}
+
+.badge-media {
+  background-color: var(--color-priority-medium-bg);
+  color: var(--color-priority-medium-text);
+}
+
+.badge-baixa {
+  background-color: var(--color-priority-low-bg);
+  color: var(--color-priority-low-text);
 }
 
 .checkbox-container {
@@ -149,15 +202,15 @@ code {
   height: 1.25rem; /* h-5 */
   width: 1.25rem; /* w-5 */
   border-radius: 0.375rem; /* rounded-md */
-  border: 1px solid var(--color-neutral-300); /* border-gray-300 (using neutral as per theme) */
+  border: 1px solid var(--color-neutral-300);
   transition-property: background-color, border-color, color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
   transition-duration: 200ms;
 }
 
 .checkbox-container input[type="checkbox"]:checked {
-  background-color: var(--color-primary-500);
-  border-color: transparent;
+  background-color: var(--color-foco-accent);
+  border-color: var(--color-foco-accent);
 }
 
 .checkbox-container input[type="checkbox"]:focus {

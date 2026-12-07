@@ -2,105 +2,125 @@
   "taskLists": [
     {
       "id": "default",
-      "title": "All Tasks",
+      "title": "Todas as tarefas",
       "filters": []
     },
     {
-      "id": "ms-build-2025",
-      "title": "Microsoft Build 2025",
+      "id": "trabalho",
+      "title": "Trabalho",
       "filters": [
         {
           "type": "tag",
-          "value": "Build"
+          "value": "Trabalho"
         }
       ]
     },
     {
-      "id": "github-universe-2025",
-      "title": "GitHub Universe 2025",
+      "id": "pessoal",
+      "title": "Pessoal",
       "filters": [
         {
           "type": "tag",
-          "value": "Universe"
+          "value": "Pessoal"
+        }
+      ]
+    },
+    {
+      "id": "produto",
+      "title": "Produto",
+      "filters": [
+        {
+          "type": "tag",
+          "value": "Produto"
         }
       ]
     }
   ],
   "tags": [
-    "GitHub",
-    "Microsoft",
-    "Build",
-    "Universe",
-    "Copilot",
-    "Actions",
-    "DevOps",
-    "AI",
-    "Community",
-    "Keynote"
+    "Trabalho",
+    "Pessoal",
+    "Produto",
+    "Alta",
+    "Média",
+    "Baixa"
   ],
   "tasks": [
     {
-      "id": 1001,
-      "title": "Attend Day 1 Keynote",
-      "description": "Main conference keynote with major announcements",
+      "id": 1,
+      "title": "Preparar reunião de alinhamento",
+      "description": "Definir pauta e materiais de apoio",
       "isCompleted": false,
-      "tags": ["Microsoft", "Build", "Keynote"]
+      "isNew": true,
+      "project": "Trabalho",
+      "priority": "media",
+      "due": "Hoje, sem horário",
+      "tags": ["Trabalho"]
     },
     {
-      "id": 1002,
-      "title": "Attend Day 2 Keynote",
-      "description": "Technical deep dive keynote session",
+      "id": 2,
+      "title": "Finalizar apresentação trimestral",
+      "description": "Consolidar números e revisar slides",
       "isCompleted": false,
-      "tags": ["Microsoft", "Build", "Keynote"]
+      "isNew": false,
+      "project": "Trabalho",
+      "priority": "alta",
+      "due": "Hoje, 14:00",
+      "tags": ["Trabalho"]
     },
     {
-      "id": 1003,
-      "title": "GitHub Copilot Lab",
-      "description": "Try out the latest and greatest features of GitHub Copilot",
+      "id": 3,
+      "title": "Revisar fluxo de onboarding",
+      "description": "Simplificar etapas do cadastro inicial",
       "isCompleted": false,
-      "tags": ["Microsoft", "Build", "Copilot", "AI", "GitHub"]
+      "isNew": false,
+      "project": "Produto",
+      "priority": "media",
+      "due": "Hoje, 17:30",
+      "tags": ["Produto"]
     },
     {
-      "id": 1004,
-      "title": "Attend GitHub Actions session",
-      "description": "Learn about GitHub Actions improvements and new features",
+      "id": 4,
+      "title": "Agendar consulta anual",
+      "description": "Renovação preventiva",
       "isCompleted": false,
-      "tags": ["Microsoft", "Build", "GitHub", "Actions"]
+      "isNew": false,
+      "project": "Pessoal",
+      "priority": "baixa",
+      "due": "Amanhã, 09:00",
+      "tags": ["Pessoal"]
     },
     {
-      "id": 1005,
-      "title": "Contribute to an open source project (find a good first issue)",
-      "description": "Find a good first issue to work on at the hackathon",
+      "id": 5,
+      "title": "Enviar relatório de desempenho",
+      "description": "Compilar métricas do trimestre",
       "isCompleted": false,
-      "tags": ["Microsoft", "Build", "GitHub", "Community"]
+      "isNew": false,
+      "project": "Trabalho",
+      "priority": "alta",
+      "due": "Qua, 28 mai",
+      "tags": ["Trabalho"]
     },
     {
-      "id": 2001,
-      "title": "Register for GitHub Universe 2025",
-      "description": "Early bird tickets available soon",
+      "id": 6,
+      "title": "Comprar ingressos para o festival",
+      "description": "Comprar antecipado",
       "isCompleted": false,
-      "tags": ["GitHub", "Universe"]
+      "isNew": false,
+      "project": "Pessoal",
+      "priority": "media",
+      "due": "Qui, 29 mai",
+      "tags": ["Pessoal"]
     },
     {
-      "id": 2002,
-      "title": "Meet with GitHub engineering team",
-      "description": "Schedule office hours with product teams",
-      "isCompleted": false,
-      "tags": ["GitHub", "Universe", "Community"]
-    },
-    {
-      "id": 2003,
-      "title": "Attend GitHub Actions workshop",
-      "description": "Learn about the newest CI/CD features",
-      "isCompleted": false,
-      "tags": ["GitHub", "Universe", "Actions", "DevOps"]
-    },
-    {
-      "id": 2004,
-      "title": "Do some live coding and collab Universe",
-      "description": "Prepare demo and documentation",
-      "isCompleted": false,
-      "tags": ["GitHub", "Universe", "Community"]
+      "id": 7,
+      "title": "Atualizar documentação da API",
+      "description": "Endpoints novos e exemplos de uso",
+      "isCompleted": true,
+      "isNew": false,
+      "project": "Produto",
+      "priority": "baixa",
+      "due": "Ontem",
+      "tags": ["Produto"]
     }
   ]
 }
