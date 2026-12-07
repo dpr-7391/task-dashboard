@@ -34,8 +34,7 @@ export const DataHydrationService = {
    * @returns {boolean}
    */
   shouldHydrate: () => {
-    // Check if the VITE_ENABLE_DATA_HYDRATION environment variable is set to 'true'
-    // This allows controlling hydration via build configuration or environment
-    return import.meta.env.VITE_ENABLE_DATA_HYDRATION === 'true';
+    // Show the reference dashboard by default; clean builds can opt out.
+    return import.meta.env.VITE_ENABLE_DATA_HYDRATION !== 'false';
   }
 };

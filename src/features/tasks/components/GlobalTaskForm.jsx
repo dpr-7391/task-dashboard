@@ -77,7 +77,8 @@ function GlobalTaskForm({ onCancel }) {
         <input
           ref={inputRef}
           type="text"
-          placeholder="What needs to be done?"
+          aria-label="Título da tarefa"
+          placeholder="O que precisa ser feito?"
           value={title}
           onChange={(e) => setTitle(e.target.value)}
           className="w-full py-3 px-4 pr-24 text-neutral-800 rounded-lg border border-neutral-200 focus:border-primary-400 focus:ring-2 focus:ring-primary-200 outline-hidden transition-all"
@@ -87,6 +88,7 @@ function GlobalTaskForm({ onCancel }) {
         <div className="absolute right-2 top-1/2 -translate-y-1/2 flex gap-1">
           <motion.button
             type="button"
+            aria-label="Cancelar"
             onClick={onCancel}
             className="p-2 text-neutral-500 hover:text-neutral-700 rounded-full hover:bg-neutral-100 transition-colors"
             whileTap={{ scale: 0.9 }}
@@ -96,6 +98,7 @@ function GlobalTaskForm({ onCancel }) {
           </motion.button>
           <motion.button
             type="submit"
+            aria-label="Salvar tarefa"
             disabled={!title.trim()}
             className={`p-2 rounded-full ${
               title.trim() 
@@ -118,7 +121,8 @@ function GlobalTaskForm({ onCancel }) {
           </div>
           <input
             type="text"
-            placeholder="Enter a new tag (press Enter or comma to add)"
+            aria-label="Etiquetas"
+            placeholder="Adicionar etiqueta (Enter ou vírgula)"
             value={newTagInput}
             onChange={(e) => setNewTagInput(e.target.value)}
             onKeyDown={handleTagKeyDown}
@@ -143,7 +147,7 @@ function GlobalTaskForm({ onCancel }) {
         {/* Matching tag suggestions - only shown when input matches existing tags */}
         {getMatchingTags().length > 0 && (
           <div className="mt-2" data-testid="tag-suggestions">
-            <p className="text-xs font-medium text-neutral-500 mb-1.5">Select matching tag:</p>
+            <p className="text-xs font-medium text-neutral-500 mb-1.5">Selecionar etiqueta:</p>
             <div className="flex flex-wrap gap-2">
               {getMatchingTags().map((tag, index) => (
                 <button
@@ -165,13 +169,12 @@ function GlobalTaskForm({ onCancel }) {
       {/* Selected tags display */}
       {selectedTags.length > 0 && (
         <div className="mb-1" data-testid="selected-tags">
-          <p className="text-xs font-medium text-neutral-500 mb-2">Selected tags:</p>
+          <p className="text-xs font-medium text-neutral-500 mb-2">Etiquetas selecionadas:</p>
           <div className="flex flex-wrap gap-2 p-2 bg-neutral-50 rounded-lg">
             {selectedTags.map((tag, index) => (
               <div 
                 key={index} 
                 className="inline-flex items-center px-3 py-1.5 rounded-full text-xs font-medium bg-primary-500 text-white group"
-                data-testid={`selected-tag-${tag}`}
               >
                 <TagIcon className="h-3 w-3 mr-1" />
                 <span>{tag}</span>

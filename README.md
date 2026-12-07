@@ -61,15 +61,25 @@ A task management application that allows users to create, organize, and filter 
 
 ### Data Hydration
 
-The application supports pre-populating the app with sample data through an optional hydration process:
+The Foco dashboard starts with the seven sample tasks from the Figma reference by default:
 
 - Sample data is defined in `src/data/initialData.json`
-- Hydration can be enabled/disabled using the `VITE_ENABLE_DATA_HYDRATION` environment variable
+- Set `VITE_ENABLE_DATA_HYDRATION=false` to start with an empty dashboard; `true` explicitly enables sample data.
 - Use the convenience scripts for development with hydration:
   - `npm run start:hydrated` - Development with sample data
   - `npm run build:hydrated` - Production build with sample data
   - `npm run build:clean` - Production build without sample data
 - GitHub Actions deployment automatically enables hydration for the production build
+
+### Foco dashboard
+
+- Layout based on Figma frame `2009:173`, with responsive desktop and mobile views.
+- Search tasks by title, project, or due label, ignoring accents; focus search with Ctrl/Cmd + K.
+- Filter by all tasks, today, upcoming tasks, completed tasks, or project.
+- Completing tasks updates progress, pending counts, and project counts.
+- Create tasks from the “Nova tarefa” dialog, with keyboard-accessible controls.
+- “Visão geral”, “Calendário”, and “Processos” are intentionally disabled because their screens are not part of the supplied reference.
+- Task and project changes remain in memory for the current session, as in the original application.
 
 ## Architecture
 
