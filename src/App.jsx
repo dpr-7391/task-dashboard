@@ -2,11 +2,9 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { PlusIcon, MagnifyingGlassIcon, BellIcon } from '@heroicons/react/24/outline';
 import {
-  Squares2x2Icon,
+  Squares2X2Icon,
   CheckBadgeIcon,
   CalendarIcon,
-  FolderIcon,
-  UserCircleIcon,
 } from '@heroicons/react/24/outline';
 import { PlusIcon as PlusSmIcon } from '@heroicons/react/24/outline';
 
@@ -52,7 +50,7 @@ function Sidebar() {
           type="button"
           className="flex items-center gap-3 px-3 py-2.5 rounded-[10px] text-neutral-500 hover:bg-neutral-100 transition-colors text-left"
         >
-          <Squares2x2Icon className="h-5 w-5" />
+          <Squares2X2Icon className="h-5 w-5" />
           Visão geral
         </button>
         <button
