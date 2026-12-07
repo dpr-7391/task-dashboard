@@ -1,0 +1,91 @@
+.foco-app { display:flex; min-height:100vh; background:#f7f7fa; color:#20212b; font:14px/1.5 'DM Sans',sans-serif; }
+.foco-app button, .foco-app input { font:inherit; }
+.foco-app button { transition:background .15s,color .15s; }
+.foco-app button:focus-visible, .foco-app a:focus-visible, .foco-app input:focus-visible { outline:2px solid #7056e8; outline-offset:3px; }
+.foco-app svg { width:20px; height:20px; flex-shrink:0; stroke-width:1.6; }
+.foco-sidebar { width:258px; flex-shrink:0; background:#fff; border-right:1px solid #eeedf3; padding:31px 20px 20px; display:flex; flex-direction:column; min-height:100vh; }
+.foco-brand { display:flex; align-items:center; gap:21px; padding:2px 12px 38px; color:#20212b; text-decoration:none; font:700 23px/35px 'Manrope',sans-serif; }
+.foco-brand-mark { width:30px; height:30px; background:#7056e8; transform:rotate(-7deg); border-radius:9px; box-shadow:0 6px 7px #7056e83d; display:flex; flex-direction:column; justify-content:center; align-items:center; gap:4px; }
+.foco-brand-mark i { width:13px; height:3px; background:white; border-radius:3px; }
+.foco-brand-mark i:last-child { width:8px; margin-left:5px; }
+.foco-nav { display:flex; flex-direction:column; gap:6px; }
+.foco-nav button, .foco-projects > button { display:flex; align-items:center; gap:13px; width:100%; height:46px; border:0; border-radius:10px; background:transparent; padding:0 12px; color:#777484; text-align:left; font-size:16px; }
+.foco-nav button > span, .foco-projects button > span { flex:1; }
+.foco-nav button:disabled { cursor:default; opacity:1; }
+.foco-nav button:not(:disabled):hover, .foco-projects > button:hover { background:#f7f5ff; }
+.foco-app button.is-active { color:#7050ef; background:#f0edff; font-weight:600; }
+.foco-nav b { display:grid; place-items:center; min-width:26px; height:24px; padding:0 8px; background:#fff; color:#7050ef; border-radius:20px; font-size:12px; font-weight:600; }
+.foco-projects { padding-top:36px; }
+.foco-projects h2 { margin:0 12px 6px; font-size:10px; line-height:23px; text-transform:uppercase; letter-spacing:1.35px; color:#aaa8b4; font-weight:700; }
+.foco-projects > button { margin-top:6px; color:#565563; }
+.foco-dot { display:inline-block; flex-shrink:0; width:8px; height:8px; border-radius:50%; }
+.foco-projects small { color:#aaa8b4; font-size:12px; font-weight:400; }
+.foco-projects > .foco-new-project { color:#aaa8b4; margin-top:10px; }
+.foco-new-project svg { width:16px; height:16px; }
+.foco-user { margin-top:auto; padding:20px 7px 0; border-top:1px solid #f0eff5; display:flex; gap:11px; align-items:center; }
+.foco-avatar { display:grid; place-items:center; width:38px; height:38px; background:#e7ddff; border-radius:12px; color:#6348c6; font-size:12px; font-weight:700; }
+.foco-user > span:nth-child(2) { flex:1; }
+.foco-user strong { display:block; font-size:12px; font-weight:700; }
+.foco-user small { display:block; font-size:10px; color:#aaa8b4; }
+.foco-user svg { width:16px; height:16px; }
+.foco-workspace { flex:1; min-width:0; }
+.foco-header { height:82px; padding:0 6.64%; display:flex; align-items:center; justify-content:space-between; gap:24px; border-bottom:1px solid #f0eff5; background:#ffffffE0; }
+.foco-search { display:flex; align-items:center; gap:10px; width:420px; max-width:calc(100% - 66px); color:#aaa8b4; }
+.foco-search svg { width:19px; height:19px; }
+.foco-search input { width:100%; min-width:0; background:none; border:0; outline:none; color:#565563; }
+.foco-search input::placeholder { color:#aaa8b4; }
+.foco-search kbd { white-space:nowrap; font:10px/21px 'DM Sans',sans-serif; border:1px solid #eeedf3; background:#f8f8fa; border-radius:6px; padding:0 6px; }
+.foco-notifications { position:relative; }
+.foco-bell { width:42px; height:42px; display:grid; place-items:center; border:1px solid #eae8f0; border-radius:11px; background:white; color:#777484; position:relative; }
+.foco-bell i { position:absolute; top:10px; right:11px; width:5px; height:5px; background:#ee7f91; border:1px solid white; border-radius:50%; }
+.foco-notification-panel { position:absolute; top:50px; right:0; width:260px; padding:20px; border:1px solid #eeedf3; border-radius:12px; background:white; box-shadow:0 8px 24px #20212b12; z-index:2; }
+.foco-main { padding:40px 58px 70px; max-width:1260px; margin:0 auto; }
+.foco-title-row { display:flex; align-items:center; justify-content:space-between; gap:24px; min-height:80px; margin-bottom:22px; }
+.foco-title-row h1 { margin:0 0 4px; font:400 36px/1.4 'Manrope',sans-serif; letter-spacing:-1.4px; }
+.foco-title-row p { margin:0; color:#777484; font-size:14px; }
+.foco-primary { display:flex; align-items:center; justify-content:center; gap:8px; flex-shrink:0; min-height:46px; padding:0 20px; background:#7050e8; color:white; border:0; border-radius:10px; font-weight:600 !important; }
+.foco-primary svg { width:16px; height:16px; }
+.foco-primary:hover { background:#6242d5; }
+.foco-progress { display:flex; align-items:center; gap:24px; min-height:73px; padding:14px 20px; background:white; border:1px solid #eae8f0; border-radius:12px; }
+.foco-progress h2 { margin:0; font-size:13px; font-weight:600; }
+.foco-progress p { margin:2px 0 0; color:#777484; font-size:12px; }
+.foco-progress > div:first-child { flex-shrink:0; }
+.foco-progress-track { flex:1; height:6px; overflow:hidden; background:#ede9f5; border-radius:10px; }
+.foco-progress-track span { display:block; height:100%; background:#9572ff; border-radius:10px; transition:width .3s; }
+.foco-progress > strong { color:#7050e8; font-size:13px; font-weight:600; }
+.foco-filters { display:flex; gap:8px; padding:24px 0; }
+.foco-filters button { padding:0 16px; height:38px; background:transparent; border:0; border-radius:8px; color:#777484; font-size:13px; }
+.foco-filters button:hover { background:#efedf5; }
+.foco-task-list { border:1px solid #eae8f0; border-radius:14px; background:white; overflow:hidden; }
+.foco-task-list ul { list-style:none; padding:0; margin:0; }
+.foco-task { min-height:79px; padding:16px 22px; border-bottom:1px solid #eeedf3; display:flex; align-items:center; gap:16px; }
+.foco-task.is-new { min-height:83px; background:#faf9ff; }
+.foco-task-label { display:flex; align-items:center; gap:16px; flex:1; min-width:0; cursor:pointer; }
+.foco-check { width:21px; height:21px; position:relative; flex-shrink:0; }
+.foco-check input { appearance:none; margin:0; display:block; width:21px; height:21px; border:1px solid #ded6fb; border-radius:7px; background:white; cursor:pointer; }
+.foco-check input:checked { background:#8b65ef; border-color:#8b65ef; }
+.foco-check svg { display:none; position:absolute; top:4px; left:4px; width:13px; height:13px; color:white; stroke-width:2.5; pointer-events:none; }
+.foco-check input:checked + svg { display:block; }
+.foco-task-content { display:block; min-width:0; }
+.foco-task-heading { display:flex; align-items:center; gap:10px; font-size:14px; font-weight:500; line-height:22px; }
+.foco-completed { text-decoration:line-through; color:#aaa8b4; }
+.foco-new-badge { background:#f0edff; color:#7050e8; font-size:11px; padding:1px 10px; border-radius:20px; flex-shrink:0; }
+.foco-task-meta { display:flex; flex-wrap:wrap; align-items:center; gap:14px; margin-top:3px; font-size:12px; color:#888494; }
+.foco-task-meta > span { display:inline-flex; align-items:center; gap:10px; }
+.foco-task-meta .foco-dot { width:6px; height:6px; }
+.foco-priority { padding:3px 11px; font-size:11px; line-height:20px; border-radius:20px; flex-shrink:0; }
+.foco-task-list footer { display:flex; justify-content:space-between; gap:12px; padding:14px 20px; min-height:46px; font-size:12px; color:#888494; }
+.foco-empty { text-align:center; padding:40px 20px; color:#888494; }
+.foco-dialog { position:fixed; inset:0; margin:auto; width:min(520px,calc(100% - 32px)); border:1px solid #eae8f0; border-radius:16px; padding:24px; color:#20212b; box-shadow:0 20px 80px #20212b26; }
+.foco-dialog::backdrop { background:#20212b66; }
+.foco-dialog h2 { font:600 23px 'Manrope',sans-serif; margin:0 0 24px; }
+.foco-dialog .global-task-form { margin:0; }
+.foco-project-form { padding:12px; }
+.foco-project-form label { display:block; font-size:12px; color:#777484; }
+.foco-project-form input { width:100%; border:1px solid #ded6fb; border-radius:6px; padding:6px; margin:6px 0; }
+.foco-project-form button { background:#f0edff; color:#7050e8; border:0; border-radius:6px; padding:6px 12px; }
+@media (min-width:1600px) { .foco-main { padding-top:48px; } }
+@media (max-width:1100px) { .foco-sidebar { width:230px; padding-left:16px; padding-right:16px; } .foco-nav button { font-size:14px; } .foco-main { padding-left:32px; padding-right:32px; } .foco-header { padding:0 32px; } }
+@media (max-width:760px) { .foco-sidebar { width:72px; padding:28px 12px 20px; } .foco-brand { padding:0 8px 32px; } .foco-brand > span:last-child, .foco-nav button span, .foco-nav b, .foco-projects, .foco-user { display:none; } .foco-nav button { font-size:0; justify-content:center; padding:0; } .foco-main { padding:24px 20px 40px; } .foco-header { padding:0 20px; height:70px; } .foco-title-row { align-items:flex-start; gap:12px; } .foco-title-row h1 { font-size:28px; } .foco-title-row p { font-size:12px; } .foco-primary { padding:0 12px; font-size:12px !important; min-height:40px; } .foco-progress { gap:12px; padding:14px; flex-wrap:wrap; } .foco-progress-track { min-width:60px; } .foco-task { padding:16px 14px; gap:10px; } .foco-task-label { gap:12px; } .foco-task-heading { flex-wrap:wrap; gap:4px; } .foco-task-list footer { font-size:10px; padding:12px; } }
+@media (max-width:480px) { .foco-sidebar { display:none; } .foco-main { padding:20px 16px 32px; } .foco-header { padding:0 16px; } .foco-title-row h1 { font-size:26px; } .foco-filters { gap:2px; } .foco-filters button { padding:0 12px; } .foco-task-heading { font-size:13px; } .foco-task-meta { font-size:11px; gap:8px; } .foco-priority { padding:2px 8px; } .foco-progress > div:first-child { width:100%; } }
+@media (prefers-reduced-motion:reduce) { .foco-app *, .foco-app *::before, .foco-app *::after { transition:none !important; animation:none !important; } }
